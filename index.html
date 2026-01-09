@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoniCare - Mechanical Engineering Excellence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Boni<span>Care</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" onclick="closeNav()">Home</a></li>
+                <li><a href="#about" onclick="closeNav()">About</a></li>
+                <li><a href="#services" onclick="closeNav()">Services</a></li>
+                <li><a href="#booking" onclick="closeNav()">Booking</a></li>
+                <li><a href="#order-tools" onclick="closeNav()">Order Tools</a></li>
+                <li><a href="#gallery" onclick="closeNav()">Gallery</a></li>
+                <li><a href="#videos" onclick="closeNav()">Videos</a></li>
+                <li><a href="#contact" onclick="closeNav()">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" onclick="toggleNav()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>BoniCare</h1>
+            <p class="hero-tagline">Engineering Excellence Through Innovation & Precision</p>
+            <div class="cta-buttons">
+                <a href="#services" class="btn btn-primary">Our Services</a>
+                <a href="#contact" class="btn btn-secondary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About BoniCare</h2>
+        <p class="section-subtitle">Meet The <span>Expert</span> Behind Boni Care</p>
+        
+        <div class="about-content">
+            <div class="about-card">
+                <div class="about-icon">🎯</div>
+                <h3>Our Mission</h3>
+                <p>To deliver cutting-edge mechanical engineering solutions that drive innovation, efficiency, and sustainable growth for businesses worldwide. We are committed to excellence in every project we undertake.</p>
+            </div>
+            
+            <div class="about-card">
+                <div class="about-icon">👁️</div>
+                <h3>Our Vision</h3>
+                <p>To be the leading mechanical engineering firm recognized globally for innovation, quality, and reliability. We envision a future where engineering seamlessly integrates with technology to create smarter solutions.</p>
+            </div>
+            
+            <div class="about-card">
+                <div class="about-icon">⚡</div>
+                <h3>Our Values</h3>
+                <p>Integrity, innovation, and customer satisfaction form the cornerstone of our operations. We believe in transparent communication, ethical practices, and delivering results that exceed expectations.</p>
+            </div>
+        </div>
+
+        <div style="margin-top: 4rem; background: var(--light-gray); padding: 3rem; border-radius: 15px;">
+            <h3 style="color: var(--primary-blue); margin-bottom: 1rem; font-size: 1.8rem;">Our Story</h3>
+            <p style="color: var(--steel-gray); line-height: 1.8;">Founded with a passion for engineering excellence, BoniCare has grown from a small team of dedicated engineers to a comprehensive mechanical engineering firm serving clients across multiple industries. With decades of combined experience, our team brings expertise in design, manufacturing, automation, and maintenance. We pride ourselves on staying at the forefront of technological advancement while maintaining the personal touch that our clients value.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" style="background: var(--light-gray);">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">Comprehensive Engineering Solutions Tailored to Your Needs</p>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">⚙️</div>
+                <h3>Diagnostics</h3>
+                <p>Comprehensive vehicle Diagnostics using advanced equipment to identify and troubleshoot any issue with your vehicle</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🏭</div>
+                <h3>Spark Plugs</h3>
+                <p>Spark Plugs inspection,cleaning, and replacement services to ensure optimal engine performance and fuel efficiency</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🤖</div>
+                <h3>Oil Change Services</h3>
+                <p>Regular oil change with quality oils and filters to keep your engine running smoothly and extend its lifespan</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🔧</div>
+                <h3>Maintenance & Support</h3>
+                <p>Preventive and corrective maintenance services ensuring your equipment operates at peak performance with minimal downtime.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>Engineering Consulting</h3>
+                <p>Expert consultation for project planning, feasibility studies, and technical assessments to guide your strategic decisions.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">♻️</div>
+                <h3>Sustainability Solutions</h3>
+                <p>Eco-friendly engineering practices and energy-efficient systems designed to reduce environmental impact while maintaining performance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2 class="section-title">Project Gallery</h2>
+        <p class="section-subtitle">Showcasing Our Engineering Excellence</p>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openModal(this)">
+                <img src="images/part2.jpg" alt="Automation Project">
+                <div class="gallery-overlay">
+                    <h4>Automation System</h4>
+                </div>
+            </div>
+            
+            <div class="gallery-item" onclick="openModal(this)">
+                <img src="images/car.jpg" alt="Manufacturing Line">
+                <div class="gallery-overlay">
+                    <h4>Manufacturing Line</h4>
+                </div>
+            </div>
+            
+            <div class="gallery-item" onclick="openModal(this)">
+                <img src="images/parts.jpg" alt="Mechanical Design">
+                <div class="gallery-overlay">
+                    <h4>CAD Design Project</h4>
+                </div>
+            </div>
+            
+            <div class="gallery-item" onclick="openModal(this)">
+                <img src="images/springs.jpg" alt="Robotic Assembly">
+                <div class="gallery-overlay">
+                    <h4>Robotic Assembly</h4>
+                </div>
+            </div>
+            
+            <div class="gallery-item" onclick="openModal(this)">
+                <img src="images/repair-car.jpg" alt="Precision Equipment">
+                <div class="gallery-overlay">
+                    <h4>Precision Equipment</h4>
+                </div>
+            </div>
+            
+            <div class="gallery-item" onclick="openModal(this)">
+                <img src="images/IMG-20251213-WA0004(1).jpg" alt="Industrial Facility">
+                <div class="gallery-overlay">
+                    <h4>Industrial Facility</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="modal" onclick="closeModal()">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <!-- Videos Section -->
+    <section id="videos" style="background: var(--light-gray);">
+        <h2 class="section-title">Demo Videos</h2>
+        <p class="section-subtitle">Watch Our Engineering Solutions in Action</p>
+        
+        <div class="videos-grid">
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h3>Automated Assembly Line</h3>
+                    <p>Watch how our automation solutions revolutionize manufacturing processes with precision and speed.</p>
+                </div>
+            </div>
+            
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h3>Oil Change Services</h3>
+                    <p>A behind-the-scenes look at our advanced design methodology using state-of-the-art oil-change technology.</p>
+                </div>
+            </div>
+            
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h3>Suspension repair</h3>
+                    <p>Discover how we integrate cutting-edge suspension-repair to enhance productivity and reduce operational costs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" style="background: var(--light-gray);">
+        <h2 class="section-title">Book Our Services</h2>
+        <p class="section-subtitle">Schedule a Consultation or Service Appointment</p>
+        
+        <div class="booking-container">
+            <div class="booking-form">
+                <h3 style="color: var(--primary-blue); margin-bottom: 2rem;">Service Booking Form</h3>
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="bookingName">Full Name *</label>
+                        <input type="text" id="bookingName" name="bookingName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingEmail">Email Address *</label>
+                        <input type="email" id="bookingEmail" name="bookingEmail" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingPhone">Phone Number *</label>
+                        <input type="tel" id="bookingPhone" name="bookingPhone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="serviceType">Service Type *</label>
+                        <select id="serviceType" name="serviceType" required>
+                            <option value="">Select a service</option>
+                            <option value="Mechanical Design">Mechanical Design</option>
+                            <option value="Manufacturing Solutions">Manufacturing Solutions</option>
+                            <option value="Automation & Robotics">Automation & Robotics</option>
+                            <option value="Maintenance & Support">Maintenance & Support</option>
+                            <option value="Engineering Consulting">Engineering Consulting</option>
+                            <option value="Equipment Repair">Equipment Repair</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingDate">Preferred Date *</label>
+                        <input type="date" id="bookingDate" name="bookingDate" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingTime">Preferred Time *</label>
+                        <input type="time" id="bookingTime" name="bookingTime" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingDetails">Additional Details</label>
+                        <textarea id="bookingDetails" name="bookingDetails" placeholder="Tell us more about your project or requirements..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        📅 Book via WhatsApp
+                    </button>
+                </form>
+            </div>
+            
+            <div class="booking-info">
+                <div class="whatsapp-card">
+                    <div class="whatsapp-icon">💬</div>
+                    <h3>Quick WhatsApp Booking</h3>
+                    <p>Get instant confirmation and discuss your needs directly with our team on WhatsApp.</p>
+                    <a href="https://wa.me/254769796069?text=Hello%20BoniCare,%20I'd%20like%20to%20book%20a%20service" class="btn btn-whatsapp" target="_blank">
+                        <span style="font-size: 1.3rem;">📱</span> Chat on WhatsApp
+                    </a>
+                </div>
+                
+                <div class="booking-benefits">
+                    <h4 style="color: var(--primary-blue); margin-bottom: 1.5rem;">Why Book With Us?</h4>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✅</span>
+                        <div>
+                            <strong>Fast Response</strong>
+                            <p>We respond within 2 hours during business hours</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✅</span>
+                        <div>
+                            <strong>Expert Engineers</strong>
+                            <p>Certified professionals with 10+ years experience</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✅</span>
+                        <div>
+                            <strong>Flexible Scheduling</strong>
+                            <p>Same-day and emergency services available</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✅</span>
+                        <div>
+                            <strong>Quality Guarantee</strong>
+                            <p>100% satisfaction guaranteed on all services</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Tools Section -->
+    <section id="order-tools">
+        <h2 class="section-title">Order Tools & Equipment</h2>
+        <p class="section-subtitle">Professional Mechanical & Repair Tools Delivered to Your Location</p>
+        
+        <div class="tools-grid">
+            <div class="tool-card">
+                <div class="tool-image">🔧</div>
+                <h3>Hand Tools</h3>
+                <p>Wrenches, screwdrivers, pliers, hammers and complete tool sets</p>
+                <div class="tool-price">From Ksh500</div>
+                <button class="btn btn-order" onclick="orderTool('Hand Tools')">Order via WhatsApp</button>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-image">⚡</div>
+                <h3>Power Tools</h3>
+                <p>Drills, grinders, sanders, saws and industrial power equipment</p>
+                <div class="tool-price">From Ksh1700</div>
+                <button class="btn btn-order" onclick="orderTool('Power Tools')">Order via WhatsApp</button>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-image">🔩</div>
+                <h3>Fasteners & Hardware</h3>
+                <p>Bolts, nuts, screws, washers and specialized fasteners</p>
+                <div class="tool-price">From Ksh620</div>
+                <button class="btn btn-order" onclick="orderTool('Fasteners & Hardware')">Order via WhatsApp</button>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-image">📏</div>
+                <h3>Measuring Tools</h3>
+                <p>Calipers, micrometers, gauges and precision instruments</p>
+                <div class="tool-price">From Ksh980</div>
+                <button class="btn btn-order" onclick="orderTool('Measuring Tools')">Order via WhatsApp</button>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-image">🛠️</div>
+                <h3>Repair Kits</h3>
+                <p>Complete repair kits for automotive, industrial and home use</p>
+                <div class="tool-price">From Ksh900</div>
+                <button class="btn btn-order" onclick="orderTool('Repair Kits')">Order via WhatsApp</button>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-image">🔌</div>
+                <h3>Welding Equipment</h3>
+                <p>Welders, torches, safety gear and welding accessories</p>
+                <div class="tool-price">From Ksh700</div>
+                <button class="btn btn-order" onclick="orderTool('Welding Equipment')">Order via WhatsApp</button>
+            </div>
+        </div>
+        
+        <div class="bulk-order-section">
+            <h3 style="color: var(--primary-blue); margin-bottom: 1rem;">Need Custom Tools or Bulk Orders?</h3>
+            <p style="margin-bottom: 2rem; color: var(--steel-gray);">We supply specialized tools and equipment for large projects. Contact us for wholesale pricing and custom requests.</p>
+            <a href="https://wa.me/254769796069?text=Hello%20BoniCare,%20I'm%20interested%20in%20bulk%20tool%20orders" class="btn btn-primary" target="_blank">
+                💼 Request Bulk Quote via WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="background: var(--light-gray);">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Let's Discuss Your Engineering Needs</p>
+        
+        <div class="contact-container">
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+            </div>
+            
+            <div class="contact-info">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <p>info@bonicare.com</p>
+                        <p>support@bonicare.com</p>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-details">
+                        <h4>Phone</h4>
+                        <p><a style="text-decoration: none;" href="tel:+254769796069" style="color: #333;">0769796069</a></p>
+                        <p>07987-6543</p>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-details">
+                        <h4>Location</h4>
+                        <p>Kisii County,Kenya</p>
+                        <p>Postal Code, City 12345</p>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <div class="contact-details">
+                        <h4>Business Hours</h4>
+                        <p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+                        <p>Saturday: 9:00 AM - 2:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Boni<span style="color: var(--accent-blue);">Care</span></div>
+            <p style="margin: 1rem 0;">Engineering Excellence Through Innovation & Precision</p>
+            <p style="color: var(--steel-gray);">&copy; 2026 BoniCare Mechanical Engineering. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
